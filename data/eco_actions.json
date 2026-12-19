@@ -1,0 +1,85 @@
+{
+  "source": "Self-created by the project team (general guidance, not an official list)",
+  "actions": [
+    {
+      "setting": "home",
+      "focus": "waste",
+      "action": "Separate waste, compost food scraps and cut single-use plastic so less litter reaches land and waterways."
+    },
+    {
+      "setting": "home",
+      "focus": "forest",
+      "action": "Save paper and buy wood or paper products from legal and responsible sources."
+    },
+    {
+      "setting": "home",
+      "focus": "wildlife",
+      "action": "Do not buy or keep wild animals as pets, and do not buy products made from protected wildlife."
+    },
+    {
+      "setting": "home",
+      "focus": "general",
+      "action": "Plant native plants and limit pesticide use to give pollinators food and shelter."
+    },
+    {
+      "setting": "school",
+      "focus": "waste",
+      "action": "Set up waste segregation and run a regular school clean-up."
+    },
+    {
+      "setting": "school",
+      "focus": "forest",
+      "action": "Join a tree growing activity that uses native species and includes care of seedlings after planting."
+    },
+    {
+      "setting": "school",
+      "focus": "wildlife",
+      "action": "Hold a poster or reporting-awareness campaign about Philippine endemic species."
+    },
+    {
+      "setting": "school",
+      "focus": "general",
+      "action": "Record the birds, insects and plants on campus to build a simple biodiversity list."
+    },
+    {
+      "setting": "community",
+      "focus": "waste",
+      "action": "Organize clean-ups and discourage open burning of waste."
+    },
+    {
+      "setting": "community",
+      "focus": "forest",
+      "action": "Work with the barangay and DENR to protect existing forest and prevent forest fires."
+    },
+    {
+      "setting": "community",
+      "focus": "wildlife",
+      "action": "Report illegal wildlife trade or capture to DENR instead of confronting anyone."
+    },
+    {
+      "setting": "community",
+      "focus": "general",
+      "action": "Support local conservation groups and protected area volunteer programs."
+    },
+    {
+      "setting": "travel",
+      "focus": "waste",
+      "action": "Carry out everything you bring into forests and mountains."
+    },
+    {
+      "setting": "travel",
+      "focus": "forest",
+      "action": "Stay on marked trails, follow protected area rules and never leave a fire unattended."
+    },
+    {
+      "setting": "travel",
+      "focus": "wildlife",
+      "action": "Watch wildlife from a distance. Do not touch, feed, use flash on or take selfies holding wild animals."
+    },
+    {
+      "setting": "travel",
+      "focus": "general",
+      "action": "Choose tour operators that respect protected areas and local communities."
+    }
+  ]
+}

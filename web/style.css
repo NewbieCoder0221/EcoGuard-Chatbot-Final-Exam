@@ -1,0 +1,22 @@
+:root { font: 16px/1.5 system-ui, sans-serif; color: #17301f; background: #eef5ec; }
+body { margin: 0; padding: 1rem; }
+main { max-width: 46rem; margin: 1.5rem auto; }
+header { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; }
+.brand { display: flex; gap: .9rem; align-items: center; }
+h1 { margin: 0; font-size: clamp(1.6rem, 5vw, 2.2rem); color: #1f5c3f; }
+header p { margin: 0 0 .25rem; }
+.badge { display: inline-block; font-size: .75rem; font-weight: 600; background: #3e8e41; color: white; padding: .1rem .55rem; border-radius: 1rem; }
+#suggestions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.2rem; }
+article { border: 1px solid #c5dcc2; background: white; padding: .7rem .9rem; margin: .6rem 0; border-radius: .7rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+article.user { background: #dcefd3; margin-left: 3rem; }
+article strong { display: block; font-size: .8rem; color: #1f5c3f; }
+article small { display: block; margin-top: .5rem; color: #52705a; }
+article a { color: #1f5c3f; }
+#status { min-height: 1.5em; color: #46664f; font-size: .9rem; }
+form { display: grid; gap: .5rem; }
+textarea, button { font: inherit; }
+textarea { padding: .6rem; border: 1px solid #5d8a66; border-radius: .5rem; }
+button { width: fit-content; padding: .45rem .9rem; border: 0; border-radius: .5rem; background: #1f5c3f; color: white; cursor: pointer; }
+button.chip { background: white; color: #1f5c3f; border: 1px solid #8fb996; font-size: .85rem; text-align: left; }
+button:disabled { opacity: .55; cursor: default; }
+footer { margin-top: 1rem; font-size: .8rem; color: #52705a; }

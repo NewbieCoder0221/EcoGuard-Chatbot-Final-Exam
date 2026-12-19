@@ -1,0 +1,128 @@
+[
+  {
+    "common_name": "Philippine eagle",
+    "aliases": [
+      "monkey-eating eagle",
+      "haribon",
+      "agila"
+    ],
+    "scientific_name": "Pithecophaga jefferyi",
+    "iucn_status": "Critically Endangered",
+    "where_found": "Eastern Luzon, Samar, Leyte and Mindanao",
+    "threats": [
+      "deforestation from logging and farming",
+      "shooting and poaching",
+      "mining, pollution and pesticides"
+    ],
+    "note": "National bird (Proclamation No. 615, 1995). Population estimates vary by study (about 180 to 600), so no exact number is certain.",
+    "source": "Wikipedia summary citing IUCN",
+    "url": "https://en.wikipedia.org/wiki/Philippine_eagle"
+  },
+  {
+    "common_name": "Tamaraw",
+    "aliases": [
+      "mindoro dwarf buffalo"
+    ],
+    "scientific_name": "Bubalus mindorensis",
+    "iucn_status": "Critically Endangered",
+    "where_found": "Mindoro island only",
+    "threats": [
+      "habitat loss",
+      "hunting",
+      "diseases from livestock"
+    ],
+    "note": "DENR Mimaropa counted 425 in the core zone of Mts. Iglit-Baco Natural Park in April 2026 (380 in 2025). This is a count of that area, not of the whole species.",
+    "source": "DZRH report of the DENR count; Wikipedia summary citing IUCN",
+    "url": "https://www.dzrh.com.ph/post/tamaraw-population-in-mindoro-increases-by-12percent-in-2026-denr-mimaropa"
+  },
+  {
+    "common_name": "Philippine tarsier",
+    "aliases": [
+      "tarsier",
+      "mawmag"
+    ],
+    "scientific_name": "Carlito syrichta",
+    "iucn_status": "Near Threatened",
+    "where_found": "Mainly Bohol, Samar, Leyte and Mindanao",
+    "threats": [
+      "habitat loss",
+      "capture for the pet trade",
+      "stress from captivity and handling"
+    ],
+    "note": "Specially protected under Proclamation No. 1030 (1997). The IUCN assessment cited by the source dates from 2008 and may be outdated.",
+    "source": "Wikipedia summary citing IUCN",
+    "url": "https://en.wikipedia.org/wiki/Philippine_tarsier"
+  },
+  {
+    "common_name": "Philippine crocodile",
+    "aliases": [
+      "mindoro crocodile",
+      "buwaya",
+      "crocodile"
+    ],
+    "scientific_name": "Crocodylus mindorensis",
+    "iucn_status": "Critically Endangered",
+    "where_found": "Scattered sites including northern Luzon (Isabela), Dalupiri Island and parts of Mindanao",
+    "threats": [
+      "killing by people",
+      "destructive fishing",
+      "habitat destruction"
+    ],
+    "note": "The source gives a rough estimate of about 100 non-hatchling individuals, which may be outdated.",
+    "source": "Wikipedia summary citing IUCN",
+    "url": "https://en.wikipedia.org/wiki/Philippine_crocodile"
+  },
+  {
+    "common_name": "Visayan spotted deer",
+    "aliases": [
+      "philippine spotted deer",
+      "spotted deer"
+    ],
+    "scientific_name": "Rusa alfredi",
+    "iucn_status": "Endangered",
+    "where_found": "Remaining forests of Panay and Negros",
+    "threats": [
+      "deforestation and farming",
+      "hunting",
+      "live trapping for pets"
+    ],
+    "note": "It has disappeared from most of its former range.",
+    "source": "Wikipedia summary citing IUCN",
+    "url": "https://en.wikipedia.org/wiki/Visayan_spotted_deer"
+  },
+  {
+    "common_name": "Visayan warty pig",
+    "aliases": [
+      "warty pig"
+    ],
+    "scientific_name": "Sus cebifrons",
+    "iucn_status": "Critically Endangered",
+    "where_found": "Mainly Negros and Panay",
+    "threats": [
+      "habitat loss",
+      "hunting",
+      "interbreeding with domestic pigs"
+    ],
+    "note": "It has disappeared from most of its former range.",
+    "source": "Wikipedia summary citing IUCN",
+    "url": "https://en.wikipedia.org/wiki/Visayan_warty_pig"
+  },
+  {
+    "common_name": "Philippine pangolin",
+    "aliases": [
+      "pangolin",
+      "balintong",
+      "palawan pangolin"
+    ],
+    "scientific_name": "Manis culionensis",
+    "iucn_status": "Critically Endangered",
+    "where_found": "Palawan province",
+    "threats": [
+      "heavy hunting",
+      "illegal trade in scales and meat"
+    ],
+    "note": "Listed in CITES Appendix I (2016), which bans international commercial trade.",
+    "source": "Wikipedia summary citing IUCN",
+    "url": "https://en.wikipedia.org/wiki/Philippine_pangolin"
+  }
+]
