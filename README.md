@@ -7,7 +7,7 @@ EcoGuard is a simple environmental education chatbot for students and communitie
 - **Course:** DS314 — Introduction to Generative AI
 - **SDG:** 15 — Life on Land
 - **Group members:** Rynzo Raphael Ruiz and Johann Lloyd Megalbio
-- **GitHub repository:** Add the repository URL after pushing.
+- **GitHub repository:** (https://github.com/NewbieCoder0221/EcoGuard-Chatbot-Final-Exam.git)
 - **Render application:** Add the public URL after deployment.
 
 ### Contributions
