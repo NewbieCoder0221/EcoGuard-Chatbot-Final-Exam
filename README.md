@@ -10,7 +10,7 @@
 | **GitHub repo** | _add your repository link_ |
 | **Team** | _Name 1_ (role: _fill in_) · _Name 2_ (role: _fill in_) |
 
-## 1. What it does (read this first — 1 minute)
+## 1. What it does
 
 - **Who it is for:** students, teachers, community members and curious citizens in the Philippines.
 - **Problem:** people care about forests and wildlife but don't know the facts, the laws, what they can do, or who to call.
