@@ -13,7 +13,6 @@ from pydantic import BaseModel, ConfigDict, Field
 from tools.eco_tools import (
     find_reporting_channel,
     get_eco_actions,
-    get_sdg15_target,
     get_species_profile,
     search_knowledge,
 )
@@ -55,16 +54,17 @@ class SpeciesInput(Inputs):
     name: str = Field(min_length=2, max_length=80, description="Species name in English, Latin or a local name, e.g. 'Philippine eagle' or 'haribon'.")
 
 
-class SdgInput(Inputs):
-    target: str = Field(default="all", max_length=20, description="'15.1' to '15.9', '15.a' to '15.c', or 'all'.")
-
 
 class ActionsInput(Inputs):
     setting: Literal["home", "school", "community", "travel"] = Field(description="Where the user will act.")
     focus: Literal["forest", "wildlife", "waste", "general"] = Field(default="general", description="Topic.")
 
 
+
+
+
 class ReportInput(Inputs):
+    location: str = Field(default="", max_length=100, description="Optional Philippine city or province to localize office guidance.")
     concern: Literal["illegal_logging", "wildlife_trade", "injured_wildlife", "forest_fire", "other"] = Field(
         description="Kind of environmental concern.")
 
@@ -76,12 +76,10 @@ TOOLS: dict[str, Tool] = {
     "get_species_profile": Tool(
         "Look up the conservation status, range and threats of one Philippine animal species.",
         SpeciesInput, get_species_profile),
-    "get_sdg15_target": Tool(
-        "Look up the official SDG 15 (Life on Land) targets.", SdgInput, get_sdg15_target),
     "get_eco_actions": Tool(
         "List practical actions to protect nature at home, school, in the community or while travelling.",
         ActionsInput, get_eco_actions),
     "find_reporting_channel": Tool(
-        "Find which authority to contact and what to do about illegal logging, wildlife trade, "
-        "injured wildlife or a forest fire. It does not file a report.", ReportInput, find_reporting_channel),
+        "Find safety steps and national reporting channels for illegal logging, wildlife trade, "
+        "injured wildlife or a forest fire. Include location when available; never invent a local contact. It does not file a report.", ReportInput, find_reporting_channel),
 }

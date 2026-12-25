@@ -18,8 +18,8 @@ def model():
     llm = ChatGoogleGenerativeAI(
         model=os.getenv("GEMINI_MODEL", "gemini-3.1-flash-lite"),
         api_key=key,
-        max_retries=0,
-        timeout=25,
+        max_retries=2,
+        timeout=40,
         max_output_tokens=1200,
     )
     if TOOLS:

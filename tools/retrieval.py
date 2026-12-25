@@ -14,8 +14,10 @@ from functools import lru_cache
 from pathlib import Path
 
 KNOWLEDGE = Path(__file__).resolve().parent.parent / "knowledge"
-TOP_K = 3
-MIN_COVERAGE = 0.45  # Share of the query's weighted words a passage must contain.
+TOP_K = 4
+MIN_COVERAGE = 0.30  # Share of the query's words a passage must contain.
+# Too common here to show on their own that a passage is about the question.
+GENERIC_TERMS = {"philippine", "law"}
 
 STOPWORDS = set("""a about an and any are as at be been by can could did do does for from had has
 have how i in into is it its me my of on or our please should so some tell than that the their them
@@ -43,6 +45,15 @@ LOCAL_WORDS = {
     "espesye": "species", "uri": "species", "endemiko": "endemic",
     "nanganganib": "threatened", "sanhi": "causes", "dahilan": "causes", "hinungdan": "causes",
     "pilipinas": "philippines", "polinasyon": "pollination",
+    "bakawan": "mangrove", "bakawan": "mangrove", "bakawan": "mangrove",
+    "bahura": "reef", "korales": "coral", "lupa": "soil", "pagguho": "erosion",
+    "sunog": "fire", "pangangaso": "hunting", "kalakalan": "trade",
+    "kabundukan": "mountain", "kabundukan": "mountain", "katutubong": "indigenous",
+    "pagkawala": "loss", "pagkasira": "degradation", "pagpapanumbalik": "restoration",
+    "pagtitipid": "sustainable", "kalikasan": "nature", "kapaligiran": "environment",
+    "pag-aalaga": "conservation", "proteksyon": "protection", "pagprotekta": "protection",
+    "pagputol": "logging", "pagtatapon": "waste", "basura": "waste", "pagmamalasakit": "conservation",
+    "pagmimina": "mining", "katutubo": "indigenous", "tirahan": "habitat",
 }
 
 
@@ -78,10 +89,27 @@ def load_passages():
     return passages
 
 
+SYNONYMS = {
+    "forest": {"woodland", "trees", "tree"}, "deforestation": {"forestloss", "forest", "logging"},
+    "biodiversity": {"wildlife", "species", "ecosystem"}, "habitat": {"ecosystem", "home"},
+    "mangrove": {"wetland", "coastal", "forest"}, "degradation": {"damage", "decline"},
+    "conservation": {"protection", "preservation", "restore", "biodiversity"}, "erosion": {"soil", "land"},
+    "mangrove": {"wetland", "coastal", "forest", "habitat"}, "coral": {"reef", "marine", "biodiversity"},
+    "mountain": {"forest", "ecosystem", "habitat"}, "invasive": {"alien", "species", "ecosystem"},
+    "restoration": {"reforestation", "rehabilitation", "forest"}, "species": {"wildlife", "animal", "plant"},
+}
+
+def expand_terms(terms):
+    expanded = set(terms)
+    for term in list(terms):
+        expanded.update(SYNONYMS.get(term, set()))
+    return expanded
+
 def search(query):
     """Return up to TOP_K relevant passages, or an empty list."""
     passages = load_passages()
-    terms = set(tokenize(query))
+    original_terms = set(tokenize(query))
+    terms = expand_terms(original_terms)
     if not terms or not passages:
         return []
     total = len(passages)
@@ -91,16 +119,29 @@ def search(query):
         found = sum(1 for p in passages if term in p["tokens"])
         idf[term] = math.log(1 + (total - found + 0.5) / (found + 0.5))
     scored = []
+    generic_sdg15_question = bool(
+        re.search(r"\b(?:sdg|goal)\s*15\b", query, re.IGNORECASE)
+        and not re.search(r"\b(?:target|targets|indicator|indicators|15\.[0-9a-c])\b", query, re.IGNORECASE)
+    )
     for passage in passages:
         tokens = passage["tokens"]
         matched = [term for term in terms if term in tokens]
-        if sum(idf[t] for t in matched) / sum(idf.values()) < MIN_COVERAGE:
+        specific = terms - GENERIC_TERMS
+        if specific and not specific & set(tokens):
+            continue
+        if not matched or sum(1 for t in original_terms if t in tokens) / max(1, len(original_terms)) < MIN_COVERAGE:
             continue
         length = sum(tokens.values())
         score = sum(
             idf[t] * tokens[t] * 2.5 / (tokens[t] + 1.5 * (0.25 + 0.75 * length / average))
             for t in matched
         )
+        # A broad "what is SDG 15?" question asks for the goal overview,
+        # not the more detailed target/indicator reference. This small,
+        # intent-based boost makes the overview rank first without changing
+        # explicit target or indicator searches.
+        if generic_sdg15_question and passage["title"].casefold() == "what sdg 15 life on land is about":
+            score += 1.0
         scored.append((score, passage))
     scored.sort(key=lambda item: item[0], reverse=True)
     best = scored[0][0] if scored else 0

@@ -27,11 +27,6 @@ class EveryAllowedInputTests(unittest.TestCase):
                 self.assertIn(run_tool("get_eco_actions", setting=setting, focus=focus)["status"],
                               ("ok", "no_match"))
 
-    def test_every_sdg_target_exists(self):
-        for target in [f"15.{n}" for n in range(1, 10)] + ["15.a", "15.b", "15.c", "Target 15.1", "15.A"]:
-            with self.subTest(target=target):
-                self.assertEqual(run_tool("get_sdg15_target", target=target)["status"], "ok")
-
 
 class LocalLanguageTests(unittest.TestCase):
     def test_tagalog_and_bisaya_filler_words_are_ignored(self):

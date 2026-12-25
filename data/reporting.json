@@ -1,14 +1,14 @@
 {
-  "source": "DENR Citizen's Charter feedback page; DENR contacts reported by Context.ph (Sept 2026) and SunStar Cebu (Nov 2026)",
-  "url": "https://denr.gov.ph/wp-content/uploads/2024/09/Feedback-and-Complaints-Mechanism-DENR-CC-2024-2nd-Edition.pdf",
-  "reminder": "Contact numbers can change. Verify them on the official DENR website.",
+  "source": "DENR Citizen Charter and official DENR Action Center hotline publication; verify details before use",
+  "url": "https://ncr.denr.gov.ph/news-events/denr-bares-new-hotlines-for-landline-and-mobile-users/",
+  "reminder": "Contact details and government complaint channels may change. Verify current availability through the official DENR website before relying on them. The DENR Action Center hotline and the 8888 Citizens’ Complaint Center are distinct routes.",
   "types": {
     "illegal_logging": {
       "contacts": [
-        "DENR Action Center email: actioncenter@denr.gov.ph",
-        "DENR Action Center mobile: 0939-918-0169",
-        "8888 Citizens' Complaint Hotline",
-        "Nearest DENR office (CENRO or PENRO); DENR Central Visayas: (032) 328-3335"
+        "DENR Action Center: #DENR / #3367 (landline)",
+        "DENR Action Center mobile: 0917-868-DENR or 0917-885-DENR",
+        "Email: aksyonkalikasan@denr.gov.ph",
+        "8888 Citizens’ Complaint Center (a separate government complaint route; verify current availability)"
       ],
       "steps": [
         "Stay away and do not confront anyone.",
@@ -18,10 +18,10 @@
     },
     "wildlife_trade": {
       "contacts": [
-        "DENR Action Center email: actioncenter@denr.gov.ph",
-        "DENR Action Center mobile: 0939-918-0169",
-        "8888 Citizens' Complaint Hotline",
-        "Nearest DENR office (CENRO or PENRO); DENR Central Visayas: (032) 328-3335"
+        "DENR Action Center: #DENR / #3367 (landline)",
+        "DENR Action Center mobile: 0917-868-DENR or 0917-885-DENR",
+        "Email: aksyonkalikasan@denr.gov.ph",
+        "8888 Citizens’ Complaint Center (a separate government complaint route; verify current availability)"
       ],
       "steps": [
         "Do not buy the animal, even to rescue it.",
@@ -31,10 +31,10 @@
     },
     "injured_wildlife": {
       "contacts": [
-        "DENR Action Center email: actioncenter@denr.gov.ph",
-        "DENR Action Center mobile: 0939-918-0169",
-        "8888 Citizens' Complaint Hotline",
-        "Nearest DENR office (CENRO or PENRO); DENR Central Visayas: (032) 328-3335"
+        "DENR Action Center: #DENR / #3367 (landline)",
+        "DENR Action Center mobile: 0917-868-DENR or 0917-885-DENR",
+        "Email: aksyonkalikasan@denr.gov.ph",
+        "8888 Citizens’ Complaint Center (a separate government complaint route; verify current availability)"
       ],
       "steps": [
         "Keep people and pets away.",
@@ -46,7 +46,7 @@
       "contacts": [
         "911 national emergency hotline",
         "Local Bureau of Fire Protection station",
-        "Nearest DENR office"
+        "Nearest DENR office (verify through the official DENR website)"
       ],
       "steps": [
         "Move to safety first.",
@@ -56,15 +56,25 @@
     },
     "other": {
       "contacts": [
-        "DENR Action Center email: actioncenter@denr.gov.ph",
-        "DENR Action Center mobile: 0939-918-0169",
-        "8888 Citizens' Complaint Hotline",
-        "Nearest DENR office (CENRO or PENRO); DENR Central Visayas: (032) 328-3335"
+        "DENR Action Center: #DENR / #3367 (landline)",
+        "DENR Action Center mobile: 0917-868-DENR or 0917-885-DENR",
+        "Email: aksyonkalikasan@denr.gov.ph",
+        "8888 Citizens’ Complaint Center (a separate government complaint route; verify current availability)"
       ],
       "steps": [
         "Note what happened, where and when.",
         "Keep evidence only if it is safe."
       ]
     }
-  }
+  },
+  "sources": [
+    {
+      "title": "DENR Action Center hotline publication",
+      "url": "https://ncr.denr.gov.ph/news-events/denr-bares-new-hotlines-for-landline-and-mobile-users/"
+    },
+    {
+      "title": "DENR Quality Manual (2025), Action Center / Hotline 8888 section",
+      "url": "https://denr.gov.ph/wp-content/uploads/2025/04/Rev3-Quality-Manual-Mar-13-2025_.pdf#page=21"
+    }
+  ]
 }

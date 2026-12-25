@@ -14,9 +14,11 @@
       "shooting and poaching",
       "mining, pollution and pesticides"
     ],
-    "note": "National bird (Proclamation No. 615, 1995). Population estimates vary by study (about 180 to 600), so no exact number is certain.",
-    "source": "Wikipedia summary citing IUCN",
-    "url": "https://en.wikipedia.org/wiki/Philippine_eagle"
+    "note": "BirdLife DataZone reports 128–924 mature individuals and a decreasing population trend in its 2025 IUCN Red List assessment. This is an estimate of mature individuals, not a total count of all birds.",
+    "source": "BirdLife International DataZone; IUCN Red List assessment (2025)",
+    "url": "https://datazone.birdlife.org/species/factsheet/philippine-eagle-pithecophaga-jefferyi",
+    "assessment_year": 2025,
+    "source_checked_on": "2026-12-26"
   },
   {
     "common_name": "Tamaraw",
@@ -31,9 +33,12 @@
       "hunting",
       "diseases from livestock"
     ],
-    "note": "DENR Mimaropa counted 425 in the core zone of Mts. Iglit-Baco Natural Park in April 2026 (380 in 2025). This is a count of that area, not of the whole species.",
-    "source": "DZRH report of the DENR count; Wikipedia summary citing IUCN",
-    "url": "https://www.dzrh.com.ph/post/tamaraw-population-in-mindoro-increases-by-12percent-in-2026-denr-mimaropa"
+    "note": "The 2026 figure of 425 reported by DENR MIMAROPA refers to the core zone of Mts. Iglit–Baco Natural Park, not the entire species population. Verify the current assessment and monitoring report before quoting population totals.",
+    "source": "Mammal Diversity Database for taxonomy and IUCN status; DZRH report citing DENR MIMAROPA for the 2026 core-zone count",
+    "url": "https://www.mammaldiversity.org/taxon/1006271/",
+    "population_source": "DZRH report citing DENR MIMAROPA for the April 2026 core-zone count",
+    "population_url": "https://www.dzrh.com.ph/post/tamaraw-population-in-mindoro-increases-by-12percent-in-2026-denr-mimaropa",
+    "source_checked_on": "2026-12-26"
   },
   {
     "common_name": "Philippine tarsier",
@@ -49,9 +54,11 @@
       "capture for the pet trade",
       "stress from captivity and handling"
     ],
-    "note": "Specially protected under Proclamation No. 1030 (1997). The IUCN assessment cited by the source dates from 2008 and may be outdated.",
-    "source": "Wikipedia summary citing IUCN",
-    "url": "https://en.wikipedia.org/wiki/Philippine_tarsier"
+    "note": "The cited IUCN assessment is from 2020. Conservation status and distribution should be checked against the latest assessment before consequential use.",
+    "source": "IUCN Red List assessment (2020); American Society of Mammalogists Mammal Diversity Database",
+    "url": "https://doi.org/10.2305/IUCN.UK.2020-3.RLTS.T21492A17978520.en",
+    "assessment_year": 2020,
+    "source_checked_on": "2026-12-26"
   },
   {
     "common_name": "Philippine crocodile",
@@ -68,9 +75,11 @@
       "destructive fishing",
       "habitat destruction"
     ],
-    "note": "The source gives a rough estimate of about 100 non-hatchling individuals, which may be outdated.",
-    "source": "Wikipedia summary citing IUCN",
-    "url": "https://en.wikipedia.org/wiki/Philippine_crocodile"
+    "note": "The Crocodile Specialist Group lists a 2016 Red List assessment. The status is Critically Endangered; population estimates and site-level distribution should be treated as date-sensitive.",
+    "source": "IUCN Species Survival Commission Crocodile Specialist Group; IUCN Red List assessment (2016)",
+    "url": "https://iucncsg.org/crocodylians/crocodylus-mindorensis/",
+    "assessment_year": 2016,
+    "source_checked_on": "2026-12-26"
   },
   {
     "common_name": "Visayan spotted deer",
@@ -86,9 +95,10 @@
       "hunting",
       "live trapping for pets"
     ],
-    "note": "It has disappeared from most of its former range.",
-    "source": "Wikipedia summary citing IUCN",
-    "url": "https://en.wikipedia.org/wiki/Visayan_spotted_deer"
+    "note": "Mammal Diversity Database lists the species as Endangered globally. A 2024 IUCN SSC Deer Specialist Group newsletter reported very few confirmed remaining wild populations; current site-level distribution should be verified.",
+    "source": "American Society of Mammalogists Mammal Diversity Database; IUCN SSC Deer Specialist Group / Talarak Foundation field report (2024)",
+    "url": "https://www.mammaldiversity.org/taxon/1006322/",
+    "source_checked_on": "2026-12-26"
   },
   {
     "common_name": "Visayan warty pig",
@@ -103,9 +113,10 @@
       "hunting",
       "interbreeding with domestic pigs"
     ],
-    "note": "It has disappeared from most of its former range.",
-    "source": "Wikipedia summary citing IUCN",
-    "url": "https://en.wikipedia.org/wiki/Visayan_warty_pig"
+    "note": "The IUCN SSC specialist group lists the species as Critically Endangered. Its distribution and population details are limited and should be treated cautiously.",
+    "source": "IUCN SSC Pigs, Peccaries and Hippos Specialist Group",
+    "url": "https://www.iucn-wpsg.org/visayan-warty-pig",
+    "source_checked_on": "2026-12-26"
   },
   {
     "common_name": "Philippine pangolin",
@@ -121,8 +132,9 @@
       "heavy hunting",
       "illegal trade in scales and meat"
     ],
-    "note": "Listed in CITES Appendix I (2016), which bans international commercial trade.",
-    "source": "Wikipedia summary citing IUCN",
-    "url": "https://en.wikipedia.org/wiki/Philippine_pangolin"
+    "note": "The IUCN SSC Pangolin Specialist Group lists the Philippine pangolin as Critically Endangered. Detailed population estimates are not asserted here because they are uncertain.",
+    "source": "IUCN SSC Pangolin Specialist Group",
+    "url": "https://pangolinsg.org/portfolio/philippine-pangolin/",
+    "source_checked_on": "2026-12-26"
   }
 ]

@@ -13,7 +13,7 @@ IDLE_SECONDS = 3600
 # Facts are pinned so they survive after older messages leave the window.
 END = r"(?=[.,!?;\n]|\s+(?:and|but|so|can|what|how|ug|og|at)\b|$)"
 FACT_PATTERNS = {
-    "name": rf"\b(?:my name is|please call me|ako si|ang ngalan nako(?: kay)?)\s+([^\W\d_][\w'-]{{1,29}}){END}",
+    "name": rf"\b(?:my name is|please call me|ako si|ang ngalan nako(?: kay)?)\s+([^\W\d_][\w' -]{{1,59}}?){END}",
     "location": rf"\b(?:i live in|i am from|i'm from|taga[- ]|nakatira ako sa|nagpuyo ko sa)\s*([^\W\d_][\w' -]{{1,39}}?){END}",
     "role": r"\bi(?: am|'m) a(?:n)? (student|teacher|farmer|hiker|parent|barangay official)\b",
     "language": r"\b(?:answer|reply|respond|speak|tubag|sumagot)\b.{0,20}?\b(?:in|sa)\s+(english|cebuano|bisaya|tagalog|filipino)\b",
