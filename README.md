@@ -76,19 +76,6 @@ python demo_test.py
 
 See `docs/test_results.md` for the live scenarios observed so far, their outcomes and the remaining testing notes. Repeat any scenario marked partial before the final presentation.
 
-## Deploy on Render
-
-The `render.yaml` file is not needed. Create the service through the Render website:
-
-1. Push this project to GitHub.
-2. In Render, choose **New → Web Service** and connect the GitHub repository.
-3. Set the build command to `pip install -r requirements.txt`.
-4. Set the start command to `uvicorn main:app --host 0.0.0.0 --port $PORT`.
-5. Add `GEMINI_API_KEY` as a secret environment variable. Add `GEMINI_MODEL` with value `gemini-3.1-flash-lite`.
-6. Deploy and test the public URL and `/health` endpoint.
-
-Never upload `.env`, API keys or passwords to GitHub.
-
 ## Limitations
 
 - The knowledge base is small and uses keyword retrieval, not vector embeddings.
