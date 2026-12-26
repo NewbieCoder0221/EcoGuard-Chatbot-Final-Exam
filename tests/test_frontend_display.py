@@ -27,11 +27,14 @@ class FrontendDisplayTests(unittest.TestCase):
         self.assertIn('id="send"', HTML)
         self.assertIn('id="form"', HTML)
 
-    def test_execution_status_is_preserved_and_displayed(self):
+    def test_execution_status_is_preserved_without_showing_tool_names(self):
         self.assertIn('m.status === "model_error"', HTML)
         self.assertIn('m.status === "recovered"', HTML)
         self.assertIn('m.status === "partial"', HTML)
-        self.assertIn('no tool executed (model error)', HTML)
+        self.assertIn('m.status === "blocked"', HTML)
+        self.assertNotIn('Tools used:', HTML)
+        self.assertNotIn('m.tools', HTML)
+        self.assertNotIn('data.tools', HTML)
 
     def test_previous_chat_and_migration_features_remain(self):
         self.assertIn('id="migration-dialog"', HTML)

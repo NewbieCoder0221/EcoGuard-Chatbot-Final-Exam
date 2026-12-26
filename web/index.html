@@ -38,8 +38,6 @@ header p{margin:0;font-size:14px}
 .empty{margin:auto;text-align:center;color:var(--forest);max-width:560px;padding:12px 0}
 .empty h2{margin:0 0 6px;font-size:20px}
 .empty p{margin:0 0 12px;line-height:1.45}
-.pill{display:inline-block;background:#e3f2e3;border:1px solid var(--line);color:var(--forest);border-radius:12px;padding:1px 8px;margin:2px 4px 0 0;font-size:12px}
-.pill.rag{background:#fff3d6;border-color:#e0a526}
 .sources{margin-top:8px;padding:8px 10px;background:#f4f9f4;border-left:3px solid var(--leaf);border-radius:6px;font-size:13px}
 .sources strong{display:block;color:var(--forest)}
 .msg a{color:inherit;text-decoration:underline}
@@ -131,7 +129,6 @@ function validChat(chat) {
 function normalizeMessages(messages) {
   return messages.filter(m => m && (m.role === "user" || m.role === "assistant") && typeof m.content === "string")
     .map(m => ({ role: m.role, content: m.content,
-      ...(Array.isArray(m.tools) ? { tools: m.tools } : {}),
       ...(typeof m.status === "string" ? { status: m.status } : {}),
       ...(typeof m.error_type === "string" ? { error_type: m.error_type } : {}) }));
 }
@@ -253,18 +250,7 @@ function bubble(m) {
     const box = el("div", "sources"); box.appendChild(el("strong", "", "📎 Sources"));
     addText(box, sources); div.appendChild(box);
   }
-  // Tool badges: proves to the reader which tools the AI chose to call.
-  if (Array.isArray(m.tools)) {
-    const t = el("div", "tools", "Tools used: ");
-    const names = [...new Set(m.tools)];
-    if (!names.length) {
-      const label = m.status === "blocked" ? "blocked by safety check" :
-        m.status === "model_error" ? "no tool executed (model error)" : "none (answered directly)";
-      t.appendChild(el("span", "pill", label));
-    }
-    for (const n of names) t.appendChild(el("span", "pill" + (n === "search_knowledge" ? " rag" : ""), n === "search_knowledge" ? "search_knowledge (RAG)" : n));
-    div.appendChild(t);
-  }
+  // Internal tool names are intentionally hidden from the chat interface.
   $("log").appendChild(div);
   $("log").scrollTop = $("log").scrollHeight;
   return div;
@@ -356,7 +342,7 @@ $("form").onsubmit = async e => {
     const chat = find(current) || create([{ role: "user", content: text }]);
     if (!find(current)) { current = chat.id; chat.messages = []; }
     chat.messages.push({ role: "user", content: text },
-      { role: "assistant", content: data.answer, tools: data.tools,
+      { role: "assistant", content: data.answer,
         status: data.status, error_type: data.error_type || "" });
     $("input").value = "";
     save(); busy = false; render();
